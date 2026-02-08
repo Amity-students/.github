@@ -29,10 +29,6 @@
   <img src="https://img.shields.io/badge/Beginner%20Welcome-Yes-brightgreen?style=flat-square" />
 </p>
 
-> ⚠️ GitHub does not provide a public badge for member count automatically.  
-But we can add a manual one like:  
-`Members: 20+` (you update it when it grows)
-
 ---
 
 ## 🚀 Our Mission
