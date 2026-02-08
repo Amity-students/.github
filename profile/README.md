@@ -85,7 +85,7 @@ We work with many technologies including:
 - 🐍 Python  
 - ☕ Java  
 - 🐘 PostgreSQL / MySQL  
-- 📱 Mobile projects (optional)  
+- 📱 Mobile projects   
 
 ---
 
